@@ -1,0 +1,216 @@
+1782576154978	geckodriver	INFO	Listening on 127.0.0.1:60837
+1782576155013	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/usr/bin/firefox" "--m ... 00" "--remote-debugging-port" "39469" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "/tmp/rust_mozprofileJ75E2E"
+1782576155582	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-width"
+console.error: "Warning: unrecognized command line flag" "-height"
+1782576155739	Marionette	INFO	Listening on port 35651
+WebDriver BiDi listening on ws://127.0.0.1:39469
+Read port: 35651
+1782576155920	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+[WARN  glean_core::upload] Attempted to enqueue a duplicate ping 4007f770-c885-4b49-9c01-57e1c9d34db4 at /submit/firefox-crashreporter/deletion-request/1/4007f770-c885-4b49-9c01-57e1c9d34db4.
+JavaScript warning: https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP, line 189: Script terminated by timeout at:
+Fd@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:189:303
+Gd@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:190:157
+Gd@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:190:189
+Gd@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:190:189
+QC@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:612:1262
+OC.prototype.flush@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:618:45
+OC.prototype.push@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:616:379
+XC@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:619:467
+YR/<@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:824:161
+k.Vq/<@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:768:126
+k.Vq/c/<@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:767:418
+
+1782576539535	Marionette	INFO	Stopped listening on port 35651
+JavaScript error: resource://gre/modules/PrivateBrowsingUtils.sys.mjs, line 50: TypeError: can't access property "QueryInterface", aWindow.docShell is null
+1782576833294	geckodriver	INFO	Listening on 127.0.0.1:42629
+1782576833333	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/usr/bin/firefox" "--m ... 00" "--remote-debugging-port" "49341" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "/tmp/rust_mozprofile6425VO"
+1782576833866	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-width"
+console.error: "Warning: unrecognized command line flag" "-height"
+1782576834021	Marionette	INFO	Listening on port 36817
+Read port: 36817
+WebDriver BiDi listening on ws://127.0.0.1:49341
+1782576834076	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+1782576876206	RemoteAgent	WARN	TimedPromise timed out after 5000 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:448:24
+TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:432:10
+waitForWindowState@chrome://remote/content/shared/WindowManager.sys.mjs:708:9
+restoreWindow@chrome://remote/content/shared/WindowManager.sys.mjs:567:13
+minimizeWindow@chrome://remote/content/shared/WindowManager.sys.mjs:539:22
+minimizeWindow@chrome://remote/content/marionette/driver.sys.mjs:2471:31
+1782576881239	RemoteAgent	WARN	TimedPromise timed out after 5000 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:448:24
+TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:432:10
+waitForWindowState@chrome://remote/content/shared/WindowManager.sys.mjs:708:9
+minimizeWindow@chrome://remote/content/shared/WindowManager.sys.mjs:543:13
+JavaScript warning: https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP, line 618: Script terminated by timeout at:
+OC.prototype.flush/l<@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:618:31
+OC.prototype.flush@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:618:32
+OC.prototype.push@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:616:379
+XC@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:619:467
+YR/<@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:824:161
+k.Vq/<@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:768:126
+k.Vq/c/<@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:767:418
+
+1782577133897	Marionette	INFO	Stopped listening on port 36817
+JavaScript error: resource://gre/modules/PrivateBrowsingUtils.sys.mjs, line 50: TypeError: can't access property "QueryInterface", aWindow.docShell is null
+1782577260980	geckodriver	INFO	Listening on 127.0.0.1:53367
+1782577261019	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/usr/bin/firefox" "--m ... 00" "--remote-debugging-port" "40961" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "/tmp/rust_mozprofilegXxIsv"
+1782577261570	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-width"
+console.error: "Warning: unrecognized command line flag" "-height"
+1782577261734	Marionette	INFO	Listening on port 40435
+WebDriver BiDi listening on ws://127.0.0.1:40961
+Read port: 40435
+1782577261887	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+1782577290874	RemoteAgent	WARN	TimedPromise timed out after 5000 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:448:24
+TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:432:10
+waitForWindowState@chrome://remote/content/shared/WindowManager.sys.mjs:708:9
+restoreWindow@chrome://remote/content/shared/WindowManager.sys.mjs:567:13
+minimizeWindow@chrome://remote/content/shared/WindowManager.sys.mjs:539:22
+minimizeWindow@chrome://remote/content/marionette/driver.sys.mjs:2471:31
+1782577295886	RemoteAgent	WARN	TimedPromise timed out after 5000 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:448:24
+TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:432:10
+waitForWindowState@chrome://remote/content/shared/WindowManager.sys.mjs:708:9
+minimizeWindow@chrome://remote/content/shared/WindowManager.sys.mjs:543:13
+1782577453908	RemoteAgent	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:448:24
+TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:432:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.sys.mjs:465:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.sys.mjs:218:33
+JavaScript warning: https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP, line 136: Script terminated by timeout at:
+m@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:136:462
+P@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:609:224
+Oj@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:320:83
+PK@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:720:380
+k.wt@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:818:472
+b@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:823:725
+v@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:614:194
+Yl@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:351:648
+QC@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:614:292
+OC.prototype.flush@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:618:45
+OC.prototype.push@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:616:379
+XC@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:619:467
+YR/<@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:824:161
+k.Vq/<@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:768:126
+k.Vq/c/<@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:767:418
+
+1782577460602	Marionette	INFO	Stopped listening on port 40435
+JavaScript error: resource://gre/modules/PrivateBrowsingUtils.sys.mjs, line 50: TypeError: can't access property "QueryInterface", aWindow.docShell is null
+1782577461002	geckodriver::marionette	ERROR	Failed to close browser connection: unknown error
+1782577468663	geckodriver	INFO	Listening on 127.0.0.1:51371
+1782577468702	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/usr/bin/firefox" "--m ... 00" "--remote-debugging-port" "55197" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "/tmp/rust_mozprofileKuxbzZ"
+1782577469256	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-width"
+console.error: "Warning: unrecognized command line flag" "-height"
+1782577469422	Marionette	INFO	Listening on port 43251
+WebDriver BiDi listening on ws://127.0.0.1:55197
+Read port: 43251
+1782577469587	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+1782577495420	RemoteAgent	WARN	TimedPromise timed out after 5000 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:448:24
+TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:432:10
+waitForWindowState@chrome://remote/content/shared/WindowManager.sys.mjs:708:9
+restoreWindow@chrome://remote/content/shared/WindowManager.sys.mjs:567:13
+minimizeWindow@chrome://remote/content/shared/WindowManager.sys.mjs:539:22
+minimizeWindow@chrome://remote/content/marionette/driver.sys.mjs:2471:31
+1782577500422	RemoteAgent	WARN	TimedPromise timed out after 5000 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:448:24
+TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:432:10
+waitForWindowState@chrome://remote/content/shared/WindowManager.sys.mjs:708:9
+minimizeWindow@chrome://remote/content/shared/WindowManager.sys.mjs:543:13
+JavaScript warning: https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP, line 306: Script terminated by timeout at:
+Xi/<@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:306:681
+Xi@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:306:649
+gm@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:353:389
+hm</<@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:353:505
+
+1782577693165	Marionette	INFO	Stopped listening on port 43251
+JavaScript error: resource://gre/modules/PrivateBrowsingUtils.sys.mjs, line 50: TypeError: can't access property "QueryInterface", aWindow.docShell is null
+1782577693654	geckodriver::marionette	ERROR	Failed to close browser connection: unknown error
+1782577703627	geckodriver	INFO	Listening on 127.0.0.1:55899
+1782577703663	mozrunner::runner	INFO	Running command: MOZ_CRASHREPORTER="1" MOZ_CRASHREPORTER_NO_REPORT="1" MOZ_CRASHREPORTER_SHUTDOWN="1" "/usr/bin/firefox" "--m ... 00" "--remote-debugging-port" "52327" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "/tmp/rust_mozprofileyJMrDl"
+1782577704201	Marionette	INFO	Marionette enabled
+console.error: "Warning: unrecognized command line flag" "-width"
+console.error: "Warning: unrecognized command line flag" "-height"
+1782577704363	Marionette	INFO	Listening on port 39073
+WebDriver BiDi listening on ws://127.0.0.1:52327
+Read port: 39073
+1782577704525	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+console.error: "Experiment desktop-release-rollout-show-relay-to-all-browsers-next-sign-up-modal-cta has unknown featureId: email-autocomplete-relay"
+console.error: "Experiment visual-card-updates has unknown featureId: newtabRefinedCardsLayout"
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+JavaScript warning: https://zefoy.com/assets/53fbc84b11a13a7942a850361e5d7b49.js?v=1782462475, line 1: WEBGL_debug_renderer_info is deprecated in Firefox and will be removed. Please use RENDERER.
+1782577730101	RemoteAgent	WARN	TimedPromise timed out after 5000 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:448:24
+TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:432:10
+waitForWindowState@chrome://remote/content/shared/WindowManager.sys.mjs:708:9
+restoreWindow@chrome://remote/content/shared/WindowManager.sys.mjs:567:13
+minimizeWindow@chrome://remote/content/shared/WindowManager.sys.mjs:539:22
+minimizeWindow@chrome://remote/content/marionette/driver.sys.mjs:2471:31
+1782577735151	RemoteAgent	WARN	TimedPromise timed out after 5000 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:448:24
+TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:432:10
+waitForWindowState@chrome://remote/content/shared/WindowManager.sys.mjs:708:9
+minimizeWindow@chrome://remote/content/shared/WindowManager.sys.mjs:543:13
+1782577939190	RemoteAgent	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:448:24
+TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:432:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.sys.mjs:465:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.sys.mjs:218:33
+1782577967720	RemoteAgent	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:448:24
+TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:432:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.sys.mjs:465:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.sys.mjs:218:33
+1782577996258	RemoteAgent	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:448:24
+TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:432:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.sys.mjs:465:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.sys.mjs:218:33
+1782578010487	RemoteAgent	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:448:24
+TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:432:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.sys.mjs:465:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.sys.mjs:218:33
+1782578024718	RemoteAgent	WARN	TimedPromise timed out after 500 ms: stacktrace:
+TimedPromise/<@chrome://remote/content/shared/Sync.sys.mjs:448:24
+TimedPromise@chrome://remote/content/shared/Sync.sys.mjs:432:10
+interaction.flushEventLoop@chrome://remote/content/marionette/interaction.sys.mjs:465:10
+webdriverClickElement@chrome://remote/content/marionette/interaction.sys.mjs:218:33
+JavaScript warning: https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP, line 306: Script terminated by timeout at:
+Xi/<@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:306:681
+Xi@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:306:649
+gm@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:353:389
+hm</<@https://www.googletagmanager.com/gtag/js?l=dataLayer&id=G-1WEXNS5FFP:353:505
+
+1782578026970	Marionette	INFO	Stopped listening on port 39073
+JavaScript error: resource://gre/modules/PrivateBrowsingUtils.sys.mjs, line 50: TypeError: can't access property "QueryInterface", aWindow.docShell is null
+1782578027779	geckodriver::marionette	ERROR	Failed to close browser connection: unknown error
